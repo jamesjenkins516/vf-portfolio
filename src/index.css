@@ -1,0 +1,21 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root { color-scheme: light; }
+html, body, #root { height: 100%; }
+body { @apply font-body text-neutral-800 bg-white tracking-[0.0125em]; }
+
+/* Headings tuned closer to reference */
+.h1 { @apply font-display text-5xl md:text-6xl tracking-[0.18em] uppercase; }
+.h2 { @apply font-display text-3xl md:text-4xl tracking-[0.16em] uppercase; }
+.lead { @apply text-[17px] md:text-lg text-neutral-700 leading-8; }
+
+.container-narrow { @apply max-w-6xl mx-auto px-4 md:px-8; }
+
+.topbar-title { @apply font-display tracking-[0.35em] text-base md:text-lg uppercase; }
+.topbar-sub { @apply uppercase text-[10px] md:text-xs tracking-[0.45em] text-neutral-200; }
+.nav-link { @apply uppercase text-[12px] tracking-[0.25em] hover:opacity-75; }
+
+.eyebrow { @apply uppercase tracking-[0.3em] text-xs text-neutral-600; }
+.quote-accent { @apply text-peach-500 italic; }
